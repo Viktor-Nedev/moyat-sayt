@@ -7,6 +7,7 @@
     "favicon.svg",
     "index.html",
     "robots.txt",
-    "site.webmanifest"
+    "site.webmanifest",
+    "sitemap.xml"
   ]
 }

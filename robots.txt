@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://viktor-nedev.github.io/moyat-sayt/sitemap.xml
