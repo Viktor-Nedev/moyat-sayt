@@ -1,0 +1,16 @@
+{
+  "name": "Моят сайт",
+  "short_name": "Моят сайт",
+  "lang": "bg",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

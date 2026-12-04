@@ -1,0 +1,12 @@
+{
+  "madeWith": "InkSpace",
+  "files": [
+    ".nojekyll",
+    "404.html",
+    "README.md",
+    "favicon.svg",
+    "index.html",
+    "robots.txt",
+    "site.webmanifest"
+  ]
+}
